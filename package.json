@@ -1,0 +1,42 @@
+{
+  "name": "paseo-branch-plus",
+  "version": "0.1.0",
+  "description": "Start new workspaces from origin/main or the remote branch you last picked for the project, and clean up stale local branches.",
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "git",
+    "branches",
+    "worktrees"
+  ],
+  "author": "finly",
+  "license": "MIT",
+  "repository": "github:finly/paseo-branch-plus",
+  "homepage": "https://github.com/finly/paseo-branch-plus#readme",
+  "bugs": "https://github.com/finly/paseo-branch-plus/issues",
+  "private": true,
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "index.client.ts",
+    "index.client.tsx",
+    "index.server.ts",
+    "index.server.tsx",
+    "client/",
+    "server/",
+    "shared/",
+    "assets/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.17.5",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

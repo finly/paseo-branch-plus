@@ -1,0 +1,46 @@
+{
+  "id": "branch-plus",
+  "name": "Branch+",
+  "description": "Start new workspaces from origin/main or the remote branch you last picked for the project, and clean up stale local branches.",
+  "translations": {
+    "ar": {
+      "description": "ابدأ مساحات العمل الجديدة من origin/main أو من آخر فرع بعيد اخترته للمشروع، ونظّف الفروع المحلية القديمة."
+    },
+    "es": {
+      "description": "Crea los nuevos espacios de trabajo desde origin/main o desde la última rama remota que elegiste para el proyecto, y limpia las ramas locales obsoletas."
+    },
+    "fr": {
+      "description": "Créez les nouveaux espaces de travail depuis origin/main ou la dernière branche distante choisie pour le projet, et nettoyez les branches locales obsolètes."
+    },
+    "ja": {
+      "description": "新しいワークスペースを origin/main、またはプロジェクトで最後に選んだリモートブランチから作成し、不要になったローカルブランチを整理します。"
+    },
+    "ko": {
+      "description": "새 워크스페이스를 origin/main 또는 프로젝트에서 마지막으로 고른 원격 브랜치에서 시작하고, 오래된 로컬 브랜치를 정리하세요."
+    },
+    "pt-BR": {
+      "description": "Crie novos espaços de trabalho a partir de origin/main ou do último branch remoto escolhido para o projeto e limpe branches locais antigos."
+    },
+    "ru": {
+      "description": "Создавайте новые рабочие пространства от origin/main или от последней выбранной для проекта удалённой ветки и очищайте устаревшие локальные ветки."
+    },
+    "zh-CN": {
+      "description": "让新工作区从 origin/main 或你上次为项目选择的远程分支创建，并清理过时的本地分支。"
+    }
+  },
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/00-thumbnail.png",
+    "assets/branch-plus-demo.mp4",
+    "assets/01-new-workspace.png",
+    "assets/02-remembered-pick.png",
+    "assets/03-remembered-bases.png",
+    "assets/04-reset-all.png",
+    "assets/05-branch-cleanup.png",
+    "assets/06-delete-confirm.png",
+    "assets/07-command-center.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.16.0"
+  }
+}
