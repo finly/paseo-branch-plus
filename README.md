@@ -6,6 +6,8 @@
 
 Branch+ makes new Paseo worktree workspaces start from the remote branch instead of whatever branch your main checkout has checked out, and cleans up stale local branches.
 
+https://github.com/user-attachments/assets/60c2a65f-03ae-4a2e-af6c-aed700caca13
+
 - **Main checkout on an old feature branch?** New workspaces still start from `origin/main`.
 - **Working off `origin/dev` for a while?** Pick it once and the project keeps using it.
 - **Dozens of merged branches piling up?** List them per project and delete them together.
